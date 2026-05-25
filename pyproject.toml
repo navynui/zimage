@@ -1,0 +1,20 @@
+[project]
+name = "zimageturbo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "diffusers",
+    "peft",
+    "torch==2.5.1",
+    "torchao==0.17.0",
+    "torchvision==0.20.1",
+    "transformers",
+    "xformers==0.0.29.post1",
+]
+
+[tool.uv.sources]
+transformers = { git = "https://github.com/huggingface/transformers.git" }
+diffusers = { git = "https://github.com/huggingface/diffusers.git" }
+peft = { git = "https://github.com/huggingface/peft.git" }
